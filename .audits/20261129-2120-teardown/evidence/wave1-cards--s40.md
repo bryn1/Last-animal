@@ -1,0 +1,3 @@
+QUEUED stage from ratified proposal docs/d2-visual-direction-proposal.md §5 — full scope text in proposal, file races binding. Owner ratified A+C' wave 2026-10-12 'rec for all. go'.
+S40 D2 grade pass: per-zone grade re-key (dark desaturated ambient, warm localized lights, saturation<1, contrast up, gloomy day-night anchors); step-0 renderer probe; owner picks grade from 2 variants. Dep: S39, S44; precedes S42 (file race on zone .tscn Environment).
+DoD: grade commit; before/after capture pairs on disk at the CI-effective renderer (step-0 probe transcript); 2 grade variants presented for owner pick; S44 delta row appended; LEDGER row in commit. Deps: S39, S44.

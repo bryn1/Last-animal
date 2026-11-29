@@ -13,3 +13,8 @@ Sources with run evidence worth keeping:
   imagegen-fix             2  ROOT-CAUSE.md CLOSE-NOTE.md 
   s39-evidence             1  hollow.png 
   wave1-cards              8  s46.md s40.md s47.md s39.md s44.md imagegen-fix.md s41.md s38.md 
+
+## Correction, same session
+The commit that first wrote this file said the 22 files were committed. They were not: `git add` skipped them because the ruled admit list covers named shapes (`out/*.md`, `out/frames/*/*.png`, `out/logs/gate-*.log`, `evidence/*.md`) and my `recovered/<card>/…` layout matched none of them, so the whole tree was ignored by `.audits/**`. `git add -f` is the retired practice — force-adding bypasses the only gate that keeps run bulk out of history — so the files were re-laid into the admitted shapes instead: 18 documents as `evidence/<card>--<name>.md`, 4 capture frames as `out/frames/recovered/<card>--<name>.png`. The follow-up commit carries them.
+
+Lesson recorded on the card: the pattern is doing real work, and the check that a banked artifact actually landed is `git ls-files`, not `git add` exiting 0.

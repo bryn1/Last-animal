@@ -1,0 +1,3 @@
+QUEUED stage from ratified proposal docs/d2-visual-direction-proposal.md §5 — full scope text in proposal, file races binding. Owner ratified A+C' wave 2026-10-12 'rec for all. go'.
+S47 generated textures + seam pass (C'): tileable ground/wall textures into skeleton/resources/generated/ + seam post-pass + LICENSES.md rows (fleet-generated, prompt+seed). GENERATION parallel to A-wave; INTEGRATION after S41 (file race). Dep: S46, S41 (integration only).
+DoD: tileable texture set under skeleton/resources/generated/ with seamless-2x2-tile captures; per-file prompt+seed sidecars; LICENSES.md rows (fleet-generated); integration commit sequenced AFTER S41; LEDGER row in commit. Deps: S46; S41 for integration.

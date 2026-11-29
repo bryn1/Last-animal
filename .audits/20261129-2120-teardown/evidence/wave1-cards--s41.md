@@ -1,0 +1,3 @@
+QUEUED stage from ratified proposal docs/d2-visual-direction-proposal.md §5 — full scope text in proposal, file races binding. Owner ratified A+C' wave 2026-10-12 'rec for all. go'.
+S41 ground materials: FIRST ground textures ever (flat albedo today, terrain_builder.gd ~:154-157); height/slope-blended dirt+moss+stone .gdshader and/or C'-S47 textures (C' strengthens, never gates). Dep: S40; sequenced after S38 (terrain_builder.gd race).
+DoD: material/shader commit; ground patch variation VISIBLE in captures at the CI-effective renderer (probe GREEN or documented compat path); S44 delta row; LEDGER row in commit. Deps: S40 then sequenced after S38 per file race.

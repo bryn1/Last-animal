@@ -1,0 +1,3 @@
+QUEUED stage from ratified proposal docs/d2-visual-direction-proposal.md §5 — full scope text in proposal, file races binding. Owner ratified A+C' wave 2026-10-12 'rec for all. go'.
+S39 zone-scene mounting (kills A10) — W5-A ratified = MERGE INTO S27 per proposal §0 (S39 doubles as W5-A light mount; hollow.tscn + hollow.png declared-new content ships here). Dep: S38.
+DoD: commit on stage branch; per-zone capture set shows travel visibly changes ENV identity; ZoneBossProof zone_travel re-greened AND ZONE_VISUAL_MOUNT leg GREEN with planted-RED proof; hollow.tscn + hollow.png present; LEDGER row in commit. Dep: S38.
